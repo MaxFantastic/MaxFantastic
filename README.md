@@ -17,13 +17,13 @@
 
 <div align="center">
 
-| 浏览器 · [**LightWindow**](https://github.com/MaxFantastic/LightWindow) | 看图器 · [**LightFrame（清览）**](https://github.com/MaxFantastic/LightFrame) | 音视频播放器 · **LightPlayer** |
+| 浏览器 · [**LightWindow**](https://github.com/MaxFantastic/LightWindow) | 看图器 · [**LightFrame（清览）**](https://github.com/MaxFantastic/LightFrame) | 音视频播放器 · [**LightPlayer**](https://github.com/MaxFantastic/LightPlayer) |
 | :---: | :---: | :---: |
-| <a href="https://github.com/MaxFantastic/LightWindow"><img src="./assets/lightwindow.png" alt="LightWindow 浣熊+地球" width="112" /></a> | <a href="https://github.com/MaxFantastic/LightFrame"><img src="./assets/lightframe.png" alt="LightFrame 照片+浣熊拓印" width="112" /></a> | <img src="./assets/lightplayer.png" alt="LightPlayer 戴耳机浣熊" width="112" /> |
+| <a href="https://github.com/MaxFantastic/LightWindow"><img src="./assets/lightwindow.png" alt="LightWindow 浣熊+地球" width="112" /></a> | <a href="https://github.com/MaxFantastic/LightFrame"><img src="./assets/lightframe.png" alt="LightFrame 照片+浣熊拓印" width="112" /></a> | <a href="https://github.com/MaxFantastic/LightPlayer"><img src="./assets/lightplayer.png" alt="LightPlayer 戴耳机浣熊" width="112" /></a> |
 | **浣熊 + 地球** · 常规/无痕双色 | **叠放照片 + 浣熊拓印** | **戴耳机的浣熊** |
-| ![Rust + WebView2](https://img.shields.io/badge/Rust%20%2B%20WebView2-v0.4.0-f59e0b?style=flat-square) | ![.NET 10 WPF](https://img.shields.io/badge/.NET%2010%20WPF-v0.8.0-38bdf8?style=flat-square) | ![Electron + React](https://img.shields.io/badge/Electron%20%2B%20React-Private%20·%20内测中-8b5cf6?style=flat-square) |
+| ![Rust + WebView2](https://img.shields.io/badge/Rust%20%2B%20WebView2-v0.4.0-f59e0b?style=flat-square) | ![.NET 10 WPF](https://img.shields.io/badge/.NET%2010%20WPF-v0.8.0-38bdf8?style=flat-square) | ![Electron + React](https://img.shields.io/badge/Electron%20%2B%20React-v1.0.0-8b5cf6?style=flat-square) |
 | VS Code 式停靠侧栏、横/竖标签无损切换、选区笔记与按需插件 SDK | 瀑布流图片墙、38 ms 极速 4K 解码、23 种格式关联、GIF/WebP 与 ZIP/CBZ | Win10 Groove 空间秩序 × Liquid Glass 液态玻璃、直览目录与 60Hz 滚词 |
-| [前往仓库与下载 →](https://github.com/MaxFantastic/LightWindow/releases) | [前往仓库与下载 →](https://github.com/MaxFantastic/LightFrame/releases) | *私有仓库（持续打磨中）* |
+| [前往仓库与下载 →](https://github.com/MaxFantastic/LightWindow/releases) | [前往仓库与下载 →](https://github.com/MaxFantastic/LightFrame/releases) | [前往仓库与下载 →](https://github.com/MaxFantastic/LightPlayer/releases) |
 
 </div>
 
